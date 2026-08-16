@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Habit Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Habit Tracker</h1>
+
+    <!-- Add / Edit Habit Form -->
+    <form id="habitForm">
+      <input type="text" id="name" placeholder="Habit Name">
+      <select id="category">
+        <option value="">Select Category</option>
+        <option value="Daily">Daily</option>
+        <option value="Weekly">Weekly</option>
+        <option value="Health">Health</option>
+        <option value="Study">Study</option>
+        <option value="Fitness">Fitness</option>
+      </select>
+      <input type="number" id="target" placeholder="Target Days (e.g. 7)" min="1">
+      <button type="submit" id="submitBtn">Add Habit</button>
+      <p class="error" id="error"></p>
+    </form>
+
+    <!-- Category Filters -->
+    <div class="filters">
+      <button class="filter-btn active" data-filter="All">All</button>
+      <button class="filter-btn" data-filter="Daily">Daily</button>
+      <button class="filter-btn" data-filter="Weekly">Weekly</button>
+      <button class="filter-btn" data-filter="Health">Health</button>
+      <button class="filter-btn" data-filter="Study">Study</button>
+      <button class="filter-btn" data-filter="Fitness">Fitness</button>
+    </div>
+
+    <!-- Habit Cards List -->
+    <div id="habitList"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
